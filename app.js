@@ -39,6 +39,7 @@ function makeWheel(dimension, dimensionIndex) {
   const label = element('span', 'wheel-label', dimension.label);
   label.id = `wheel-label-${dimensionIndex}`;
   const wheel = element('div', 'wheel');
+  wheel.id = `wheel-${dimensionIndex}`;
   wheel.tabIndex = 0;
   wheel.setAttribute('role', 'spinbutton');
   wheel.setAttribute('aria-labelledby', label.id);
@@ -51,7 +52,21 @@ function makeWheel(dimension, dimensionIndex) {
   const selection = element('div', 'wheel-selection');
   selection.setAttribute('aria-hidden', 'true');
   wheel.append(selection, track);
-  wrapper.append(label, wheel);
+  const stepButtons = [-1, 1].map((step) => {
+    const button = element('button', 'wheel-step');
+    button.type = 'button';
+    button.setAttribute('aria-label', `${dimension.label} ${step < 0 ? '이전' : '다음'} 항목`);
+    button.setAttribute('aria-controls', wheel.id);
+    const arrow = element('span', '', step < 0 ? '⌃' : '⌄');
+    arrow.setAttribute('aria-hidden', 'true');
+    button.append(arrow);
+    button.addEventListener('click', () => {
+      choose(state.indices[dimensionIndex] + step);
+      render();
+    });
+    return button;
+  });
+  wrapper.append(label, stepButtons[0], wheel, stepButtons[1]);
 
   let pointer = null;
   let wheelDelta = 0;

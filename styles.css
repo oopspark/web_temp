@@ -9,6 +9,12 @@ dialog{border:1px solid #e2e7de;padding:30px;width:min(440px,calc(100vw - 36px))
 @media(max-width:359px){.site-header{padding-left:18px;padding-right:18px}.header-note{letter-spacing:.2px;font-size:8px}main{padding-left:18px;padding-right:18px}.home-panel h1{font-size:27px;letter-spacing:-1.2px}.member-card{padding:13px}.member-name{font-size:17px}.filter-footer p{font-size:9px}.filter-footer output{font-size:14px}.filter-card{padding:13px}.members-heading h1{font-size:27px}.count-pill{padding:6px 10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 .group-photo-area.has-photo{min-height:0;display:block}
+.wheel-column{display:flex;flex-direction:column;align-items:stretch;gap:4px}
+.wheel-column .wheel{margin-top:0}
+.wheel-step{display:grid;place-items:center;min-height:36px;padding:0;border:1px solid #e8ebe5;border-radius:8px;background:#f7f8f5;color:var(--muted)}
+.wheel-step span{height:24px;font-size:26px;line-height:30px;font-weight:600}
+@media(hover:hover){.wheel-step:hover{background:#e9ede5;color:var(--ink);border-color:#c9d3c3}}
+.wheel-step:active{background:#dfe6d9;color:var(--ink)}
 .home-panel .primary-link{margin-top:20px}
 .group-photo-card figcaption strong{margin-top:0;font-size:14px;letter-spacing:-.3px}
 .photo-date{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
