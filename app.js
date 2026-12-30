@@ -202,7 +202,12 @@ function updateResults() {
 function updateCatalog() {
   $('#member-count').textContent = `${catalog.members.length} / ${catalog.capacity}`;
   $('#member-count').setAttribute('aria-label', `정원 ${catalog.capacity}명 중 ${catalog.members.length}명`);
-  $('#welcome-copy').replaceChildren(document.createTextNode(`지금은 ${catalog.members.length}명이 함께하고 있어요.`), document.createElement('br'), document.createTextNode(`나머지 ${catalog.capacity - catalog.members.length}명의 만남도 기다리고 있어요.`));
+  const remaining = catalog.capacity - catalog.members.length;
+  $('#welcome-copy').replaceChildren(
+    document.createTextNode(remaining > 0 ? `지금은 ${catalog.members.length}명이 함께하고 있어요.` : '서른 명의 동기가 모두 함께하고 있어요.'),
+    document.createElement('br'),
+    document.createTextNode(remaining > 0 ? `나머지 ${remaining}명의 만남도 기다리고 있어요.` : '우리 48기의 이야기를 함께 만들어가요.')
+  );
   $('#example-note').hidden = !catalog.members.some((member) => member.isMBTIExample);
   const missingBirthdays = catalog.members.filter((member) => !member.birthdayMonth).length;
   const missingMBTIs = catalog.members.filter((member) => !member.mbti).length;

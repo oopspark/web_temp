@@ -224,6 +224,22 @@
       "birthdayDay": 11,
       "mbti": "INFP",
       "isMBTIExample": false
+    },
+    {
+      "id": "member-csv-029",
+      "name": "이지은",
+      "birthdayMonth": 12,
+      "birthdayDay": 6,
+      "mbti": "INTJ",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-csv-030",
+      "name": "이승은",
+      "birthdayMonth": 12,
+      "birthdayDay": 12,
+      "mbti": "ESTJ",
+      "isMBTIExample": false
     }
   ],
   "profiles": {
