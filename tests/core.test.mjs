@@ -10,7 +10,7 @@ test('the complete 30-member roster includes the confirmed birthdays and MBTI of
   const expected = '장희우 김예빈 박현석 임현호 권예나 엄지이 전지윤 이현민 박정환 박세진 김민현 정민지2 서지우 김예준 노건휘 변수현 김효영 남지현 김수민 김다은 황현주 권하정 정민지1 박나희 이요한 신재학 이혜진 박지민 이지은 이승은'.split(' ');
   assert.deepEqual(catalog.members.map((member) => member.name), expected);
   assert.ok(catalog.members.every((member) => member.isMBTIExample === false && member.birthdayMonth !== null && member.birthdayDay !== null));
-  assert.equal(catalog.members.filter((member) => member.mbti).length, 29);
+  assert.equal(catalog.members.filter((member) => member.mbti).length, 30);
   for (const [name, birthday, mbti] of [['이지은', '12월 6일', 'INTJ'], ['이승은', '12월 12일', 'ESTJ']]) {
     const member = catalog.members.find((item) => item.name === name);
     assert.equal(birthdayText(member), birthday);
@@ -22,7 +22,7 @@ test('the complete 30-member roster includes the confirmed birthdays and MBTI of
   assert.equal(birthdayText(jimin), '2월 11일');
   assert.equal(jimin.mbti, 'INFP');
   assert.equal(filterMembers(catalog.members, { pattern: 'INFP' }).some((member) => member.id === jimin.id), true);
-  assert.equal(catalog.members.find((member) => member.name === '권예나').mbti, null);
+  assert.equal(catalog.members.find((member) => member.name === '권예나').mbti, 'ENTJ');
   assert.equal(birthdayText(catalog.members.find((member) => member.name === '박나희')), '11월 20일');
   assert.equal(catalog.capacity, 30);
 });
