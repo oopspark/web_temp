@@ -183,7 +183,6 @@ function updateProfile(pattern) {
   $('#filter-pattern').textContent = pattern;
   $('#profile-type').textContent = pattern;
   const lines = catalog?.profiles[pattern];
-  $('.profile-card').hidden = !lines;
   const container = $('#profile-lines');
   const source = $('#profile-source');
   if (lines) {
@@ -191,7 +190,7 @@ function updateProfile(pattern) {
     source.href = `https://www.mbtionline.com/mbti-types/${pattern.toLowerCase()}`;
     source.hidden = false;
   } else {
-    container.replaceChildren();
+    container.replaceChildren(element('p', 'muted', 'MBTI 네 글자를 모두 선택하면 해당 유형의 특징이 표시됩니다.'));
     source.hidden = true;
     source.removeAttribute('href');
   }

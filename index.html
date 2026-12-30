@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css?v=light-restored-9">
-  <script type="module" src="app.js?v=wheel-direction-8"></script>
+  <script type="module" src="app.js?v=mbti-profile-10"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 바로가기</a>
@@ -54,9 +54,9 @@
       <div id="member-grid" class="member-grid" aria-label="동기 명단"></div>
       <div id="empty-state" class="empty-state" hidden><h2>검색 결과 없음</h2><button id="show-all" class="secondary-button" type="button">전체 보기</button></div>
 
-      <section class="profile-card" aria-labelledby="profile-title" hidden>
+      <section class="profile-card" aria-labelledby="profile-title">
         <div class="profile-heading"><h2 id="profile-title">MBTI 특징</h2><span id="profile-type" class="type-pattern">----</span></div>
-        <div id="profile-lines"></div>
+        <div id="profile-lines" aria-live="polite"><p class="muted">MBTI 네 글자를 모두 선택하면 해당 유형의 특징이 표시됩니다.</p></div>
         <a id="profile-source" class="source-link" target="_blank" rel="noopener noreferrer" hidden>출처: MBTIonline ↗</a>
       </section>
     </section>
