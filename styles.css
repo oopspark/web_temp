@@ -11,10 +11,11 @@ dialog{border:1px solid #e2e7de;padding:30px;width:min(440px,calc(100vw - 36px))
 .group-photo-area.has-photo{min-height:0;display:block}
 .wheel-column{display:flex;flex-direction:column;align-items:stretch;gap:4px}
 .wheel-column .wheel{margin-top:0}
-.wheel-step{display:grid;place-items:center;min-height:36px;padding:0;border:1px solid #e8ebe5;border-radius:8px;background:#f7f8f5;color:var(--muted)}
-.wheel-step span{height:24px;font-size:26px;line-height:30px;font-weight:600}
-@media(hover:hover){.wheel-step:hover{background:#e9ede5;color:var(--ink);border-color:#c9d3c3}}
-.wheel-step:active{background:#dfe6d9;color:var(--ink)}
+.wheel-step{display:grid;place-items:center;min-height:36px;padding:0;border:1px solid #1a3345;border-radius:8px;background:#294c60;color:#fff}
+.wheel-chevron{display:block;width:10px;height:10px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:translateY(2px) rotate(-45deg)}
+.wheel-chevron.is-down{transform:translateY(-2px) rotate(135deg)}
+@media(hover:hover){.wheel-step:hover{background:#1a3345;border-color:#122837}}
+.wheel-step:active{background:#102532;color:#fff}
 .home-panel .primary-link{margin-top:20px}
 .group-photo-card figcaption strong{margin-top:0;font-size:14px;letter-spacing:-.3px}
 .photo-date{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}

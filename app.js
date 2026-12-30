@@ -57,7 +57,7 @@ function makeWheel(dimension, dimensionIndex) {
     button.type = 'button';
     button.setAttribute('aria-label', `${dimension.label} ${step < 0 ? '이전' : '다음'} 항목`);
     button.setAttribute('aria-controls', wheel.id);
-    const arrow = element('span', '', step < 0 ? '⌃' : '⌄');
+    const arrow = element('span', `wheel-chevron${step > 0 ? ' is-down' : ''}`);
     arrow.setAttribute('aria-hidden', 'true');
     button.append(arrow);
     button.addEventListener('click', () => {

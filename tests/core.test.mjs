@@ -7,7 +7,7 @@ const catalog = JSON.parse(await readFile(new URL('../data/cohort.json', import.
 
 test('the complete 30-member roster includes the confirmed birthdays and MBTI of both new members', () => {
   assert.equal(validateCatalog(catalog), catalog);
-  const expected = '장희우 김예빈 박현석 임현호 권예나 엄지이 전지윤 이현민 박정환 박세진 김민현 정민지j 서지우 김예준 노건휘 변수현 김효영 남지현 김수민 김다은 황현주 권하정 정민지p 박나희 이요한 신재학 이혜진 박지민 이지은 이승은'.split(' ');
+  const expected = '장희우 김예빈 박현석 임현호 권예나 엄지이 전지윤 이현민 박정환 박세진 김민현 정민지2 서지우 김예준 노건휘 변수현 김효영 남지현 김수민 김다은 황현주 권하정 정민지1 박나희 이요한 신재학 이혜진 박지민 이지은 이승은'.split(' ');
   assert.deepEqual(catalog.members.map((member) => member.name), expected);
   assert.ok(catalog.members.every((member) => member.isMBTIExample === false && member.birthdayMonth !== null && member.birthdayDay !== null));
   assert.equal(catalog.members.filter((member) => member.mbti).length, 29);
@@ -66,7 +66,7 @@ test('current and next month birthday lists sort by day and roll December into J
 });
 
 test('name search, case-insensitive type search, wildcard filter and birthday sorting combine correctly', () => {
-  assert.deepEqual(filterMembers(catalog.members, { query: '정민지' }).map((member) => member.name), ['정민지j', '정민지p']);
+  assert.deepEqual(filterMembers(catalog.members, { query: '정민지' }).map((member) => member.name), ['정민지1', '정민지2']);
   assert.equal(filterMembers(catalog.members, { query: ' enfp ' }).length, catalog.members.filter((member) => member.mbti === 'ENFP').length);
   assert.ok(filterMembers(catalog.members, { pattern: 'I---' }).every((member) => member.mbti.startsWith('I')));
   assert.equal(filterMembers(catalog.members, { query: '아무도없음' }).length, 0);
