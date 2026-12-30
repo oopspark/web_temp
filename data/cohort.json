@@ -216,6 +216,14 @@
       "birthdayDay": 18,
       "mbti": "ENTJ",
       "isMBTIExample": false
+    },
+    {
+      "id": "member-csv-028",
+      "name": "박지민",
+      "birthdayMonth": 2,
+      "birthdayDay": 11,
+      "mbti": "INFP",
+      "isMBTIExample": false
     }
   ],
   "profiles": {

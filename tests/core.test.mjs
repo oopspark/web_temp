@@ -5,12 +5,16 @@ import { dimensions, cycle, patternFor, matchesMBTI, filterMembers, birthdayText
 
 const catalog = JSON.parse(await readFile(new URL('../data/cohort.json', import.meta.url), 'utf8'));
 
-test('the published catalog contains the 27 CSV names, actual birthdays and 16 five-line profiles', () => {
+test('the published catalog contains 28 members including Park Jimin with February 11 and INFP', () => {
   assert.equal(validateCatalog(catalog), catalog);
-  const expected = '장희우 김예빈 박현석 임현호 권예나 엄지이 전지윤 이현민 박정환 박세진 김민현 정민지j 서지우 김예준 노건휘 변수현 김효영 남지현 김수민 김다은 황현주 권하정 정민지p 박나희 이요한 신재학 이혜진'.split(' ');
+  const expected = '장희우 김예빈 박현석 임현호 권예나 엄지이 전지윤 이현민 박정환 박세진 김민현 정민지j 서지우 김예준 노건휘 변수현 김효영 남지현 김수민 김다은 황현주 권하정 정민지p 박나희 이요한 신재학 이혜진 박지민'.split(' ');
   assert.deepEqual(catalog.members.map((member) => member.name), expected);
   assert.ok(catalog.members.every((member) => member.isMBTIExample === false && member.birthdayMonth !== null && member.birthdayDay !== null));
-  assert.equal(catalog.members.filter((member) => member.mbti).length, 26);
+  assert.equal(catalog.members.filter((member) => member.mbti).length, 27);
+  const jimin = catalog.members.find((member) => member.name === '박지민');
+  assert.equal(birthdayText(jimin), '2월 11일');
+  assert.equal(jimin.mbti, 'INFP');
+  assert.equal(filterMembers(catalog.members, { pattern: 'INFP' }).some((member) => member.id === jimin.id), true);
   assert.equal(catalog.members.find((member) => member.name === '권예나').mbti, null);
   assert.equal(birthdayText(catalog.members.find((member) => member.name === '박나희')), '11월 20일');
   assert.equal(catalog.capacity, 30);
