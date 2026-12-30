@@ -55,13 +55,13 @@ function makeWheel(dimension, dimensionIndex) {
   const stepButtons = [-1, 1].map((step) => {
     const button = element('button', 'wheel-step');
     button.type = 'button';
-    button.setAttribute('aria-label', `${dimension.label} ${step < 0 ? '이전' : '다음'} 항목`);
+    button.setAttribute('aria-label', `${dimension.label} ${step < 0 ? '위로' : '아래로'} 선택`);
     button.setAttribute('aria-controls', wheel.id);
     const arrow = element('span', `wheel-chevron${step > 0 ? ' is-down' : ''}`);
     arrow.setAttribute('aria-hidden', 'true');
     button.append(arrow);
     button.addEventListener('click', () => {
-      choose(state.indices[dimensionIndex] + step);
+      choose(state.indices[dimensionIndex] - step);
       render();
     });
     return button;
