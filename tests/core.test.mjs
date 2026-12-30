@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { dimensions, cycle, patternFor, matchesMBTI, filterMembers, birthdayText, validateCatalog } from '../core.js';
+import { dimensions, cycle, patternFor, matchesMBTI, filterMembers, birthdayMonths, birthdayText, validateCatalog } from '../core.js';
 
 const catalog = JSON.parse(await readFile(new URL('../data/cohort.json', import.meta.url), 'utf8'));
 
@@ -53,6 +53,16 @@ test('wheels wrap both directions without an endpoint', () => {
   assert.equal(patternFor([3, 3, 3, 3]), 'ISTJ');
   assert.equal(patternFor([-2, -2, -2, -2]), 'ENFP');
   assert.deepEqual(dimensions.map((item) => item.choices.length), [3, 3, 3, 3]);
+});
+
+test('current and next month birthday lists sort by day and roll December into January', () => {
+  const groups = birthdayMonths(catalog.members, new Date(2026, 11, 30));
+  assert.deepEqual(groups.map(({ year, month }) => [year, month]), [[2026, 12], [2027, 1]]);
+  assert.deepEqual(groups[0].members.map((member) => member.name), ['이지은', '김예준', '이승은']);
+  assert.deepEqual(groups[1].members.map((member) => member.name), ['장희우']);
+  const january = birthdayMonths(catalog.members, new Date(2027, 0, 4));
+  assert.deepEqual(january[1].members.map((member) => member.name), ['박지민']);
+  assert.ok(birthdayMonths([], new Date(2026, 11, 30)).every((group) => group.members.length === 0));
 });
 
 test('name search, case-insensitive type search, wildcard filter and birthday sorting combine correctly', () => {

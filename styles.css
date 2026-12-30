@@ -8,3 +8,15 @@ dialog{border:1px solid #e2e7de;padding:30px;width:min(440px,calc(100vw - 36px))
 @media(max-width:699px){.site-header{padding:20px 24px 12px}.header-note{font-size:9px;letter-spacing:1px}.header-divider{padding:0 4px}main{padding:24px 24px 116px}.home-panel h1{font-size:31px;letter-spacing:-1.3px}.intro{font-size:13px}.group-photo-area{min-height:290px}.group-photo-card{margin-top:26px}.group-photo-card figcaption{padding:20px}.group-photo-card figcaption strong{font-size:16px}.chapter-number{font-size:40px}.group-photo-card figcaption .eyebrow{font-size:7px;letter-spacing:1.5px}.members-heading h1{font-size:30px}.member-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.member-card{padding:17px}.mobile-break{display:block}.filter-card{padding:16px}.wheel-grid{gap:6px}.profile-card{padding:20px}.birthday-banner{padding:18px}.brand{font-size:15px}.brand img{width:32px;height:32px}.welcome-row{margin:27px 0}.closing-copy{padding-top:24px}}
 @media(max-width:359px){.site-header{padding-left:18px;padding-right:18px}.header-note{letter-spacing:.2px;font-size:8px}main{padding-left:18px;padding-right:18px}.home-panel h1{font-size:27px;letter-spacing:-1.2px}.member-card{padding:13px}.member-name{font-size:17px}.filter-footer p{font-size:9px}.filter-footer output{font-size:14px}.filter-card{padding:13px}.members-heading h1{font-size:27px}.count-pill{padding:6px 10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+.group-photo-area.has-photo{min-height:0;display:block}
+.birthday-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:22px;align-items:stretch}
+.birthday-grid .birthday-banner{display:block;min-width:0;margin:0;padding:18px;border:1px solid #edd6c9}
+.birthday-grid .birthday-banner.next-month{background:#e8eee5;border-color:#d7e0d2}
+.birthday-grid .birthday-banner h2{font-size:14px;letter-spacing:-.4px;margin-bottom:10px}
+.birthday-grid .next-month h2{color:#4c6752}
+.birthday-grid .birthday-person{flex-direction:column;align-items:flex-start;gap:2px;padding:9px 0;border-top:1px solid #b998861f;line-height:1.5;min-height:52px}
+.birthday-grid .birthday-name{font-weight:700;font-size:14px}
+.birthday-grid .birthday-date{font-size:12px;color:#8b7366;font-variant-numeric:tabular-nums}
+.birthday-grid .next-month .birthday-date{color:#657b68}
+.birthday-grid .birthday-empty{font-size:12px;color:var(--muted);padding:10px 0}
+@media(max-width:359px){.birthday-grid{gap:10px}.birthday-grid .birthday-banner{padding:14px}.birthday-grid .birthday-banner h2{font-size:13px}}

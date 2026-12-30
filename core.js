@@ -22,6 +22,21 @@ export function birthdayText(member) {
   return member.birthdayMonth && member.birthdayDay ? `${member.birthdayMonth}월 ${member.birthdayDay}일` : '생일 미등록';
 }
 
+export function birthdayMonths(members, today = new Date()) {
+  return [0, 1].map((offset) => {
+    const date = new Date(today.getFullYear(), today.getMonth() + offset, 1);
+    const month = date.getMonth() + 1;
+    return {
+      key: offset === 0 ? 'current' : 'next',
+      label: offset === 0 ? '이번 달' : '다음 달',
+      year: date.getFullYear(),
+      month,
+      members: members.filter((member) => member.birthdayMonth === month)
+        .sort((a, b) => a.birthdayDay - b.birthdayDay || a.name.localeCompare(b.name, 'ko')),
+    };
+  });
+}
+
 export function mbtiText(member) {
   return member.mbti ? `${member.mbti}${member.isMBTIExample ? ' · 예시' : ''}` : 'MBTI 미등록';
 }

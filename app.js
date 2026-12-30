@@ -1,4 +1,4 @@
-import { dimensions, cycle, patternFor, filterMembers, birthdayKey, birthdayText, mbtiText, validateCatalog } from './core.js';
+import { dimensions, cycle, patternFor, filterMembers, birthdayMonths, birthdayText, mbtiText, validateCatalog } from './core.js?v=photo-birthdays-2';
 
 const $ = (selector) => document.querySelector(selector);
 const state = { indices: [2, 2, 2, 2], query: '', order: 'name' };
@@ -215,24 +215,28 @@ function updateCatalog() {
   if (missingBirthdays) missing.push(`생일 미등록 ${missingBirthdays}명`);
   if (missingMBTIs) missing.push(`MBTI 미등록 ${missingMBTIs}명`);
   $('.data-note').textContent = missing.length ? `${missing.join(' · ')} · 추가 정보를 기다리고 있어요.` : '전달받은 생일과 MBTI를 표시하고 있어요.';
-  const month = new Date().getMonth() + 1;
-  $('#birthday-title').textContent = `${month}월의 생일`;
-  const birthdays = catalog.members.filter((member) => member.birthdayMonth === month).sort((a, b) => birthdayKey(a) - birthdayKey(b));
-  if (birthdays.length) {
-    $('#birthdays').replaceChildren(...birthdays.map((member) => {
-      const button = element('button', 'birthday-person');
-      button.type = 'button';
-      button.append(element('span', '', member.name), element('span', '', birthdayText(member)));
-      button.addEventListener('click', () => openMember(member));
-      return button;
-    }));
-  } else {
-    $('#birthdays').replaceChildren(element('p', '', catalog.members.every((member) => !member.birthdayMonth) ? '생일을 알려주시면 여기에 모아둘게요.' : '이번 달에 등록된 생일이 없어요.'));
+  for (const group of birthdayMonths(catalog.members)) {
+    $(`#birthday-title-${group.key}`).textContent = `${group.label} · ${group.month}월`;
+    const list = $(`#birthdays-${group.key}`);
+    if (group.members.length) {
+      list.replaceChildren(...group.members.map((member) => {
+        const button = element('button', 'birthday-person');
+        button.type = 'button';
+        button.append(element('span', 'birthday-name', member.name), element('span', 'birthday-date', birthdayText(member)));
+        button.addEventListener('click', () => openMember(member));
+        return button;
+      }));
+    } else {
+      list.replaceChildren(element('p', 'birthday-empty', '등록된 생일이 없어요.'));
+    }
   }
   if (catalog.groupPhoto && !$('#group-photo-area img')) {
     const image = element('img', 'group-photo');
     image.alt = '무역보험공사 48기 단체사진';
-    image.addEventListener('load', () => { $('#group-photo-area').replaceChildren(image); });
+    image.addEventListener('load', () => {
+      $('#group-photo-area').replaceChildren(image);
+      $('#group-photo-area').classList.add('has-photo');
+    });
     image.src = catalog.groupPhoto;
   }
   updateResults();

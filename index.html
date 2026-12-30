@@ -11,8 +11,8 @@
   <link rel="icon" type="image/png" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="styles.css">
-  <script type="module" src="app.js?v=roster-30"></script>
+  <link rel="stylesheet" href="styles.css?v=photo-birthdays-2">
+  <script type="module" src="app.js?v=photo-birthdays-2"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 바로가기</a>
@@ -30,13 +30,8 @@
       <h1>함께 시작한 우리,<br>무역보험공사 <span class="accent">48기.</span></h1>
       <p class="intro">서로 다른 서른 명의 이야기가<br class="mobile-break"> 하나의 시작으로 이어지는 곳.</p>
       <figure class="group-photo-card">
-        <div id="group-photo-area" class="group-photo-area">
-          <div class="photo-placeholder">
-            <svg viewBox="0 0 200 120" aria-hidden="true" class="group-illustration"><circle cx="100" cy="29" r="15"/><circle cx="53" cy="42" r="12"/><circle cx="147" cy="42" r="12"/><path d="M72 106V85c0-23 56-23 56 0v21M29 106V89c0-20 39-24 43-5M171 106V89c0-20-39-24-43-5"/></svg>
-            <p>우리의 첫 단체사진</p>
-            <span>함께한 순간이 곧 이곳에 담겨요</span>
-          </div>
-          <span class="photo-corner" aria-hidden="true">48</span>
+        <div id="group-photo-area" class="group-photo-area has-photo">
+          <img class="group-photo" src="assets/group-photo.jpg" width="1600" height="1200" alt="무역보험공사 48기 합숙연수 단체사진" fetchpriority="high" decoding="async">
         </div>
         <figcaption><div><span class="eyebrow">TOGETHER, FROM DAY ONE</span><strong>서른 명, 하나의 시작</strong></div><span class="chapter-number" aria-hidden="true">48</span></figcaption>
       </figure>
@@ -47,7 +42,10 @@
 
     <section id="members-panel" class="panel members-panel" role="tabpanel" aria-labelledby="members-tab" hidden>
       <div class="members-heading"><div><p class="eyebrow">서로를 알아가는 시간</p><h1>우리 동기들</h1></div><span id="member-count" class="count-pill">30 / 30</span></div>
-      <div class="birthday-banner"><span aria-hidden="true" class="birthday-symbol">✷</span><div><h2 id="birthday-title">이번 달의 생일</h2><div id="birthdays"><p>생일을 알려주시면 여기에 모아둘게요.</p></div></div></div>
+      <div class="birthday-grid">
+        <section class="birthday-banner" aria-labelledby="birthday-title-current"><h2 id="birthday-title-current">이번 달 생일</h2><div id="birthdays-current"><p>생일 정보를 불러오는 중이에요.</p></div></section>
+        <section class="birthday-banner next-month" aria-labelledby="birthday-title-next"><h2 id="birthday-title-next">다음 달 생일</h2><div id="birthdays-next"><p>생일 정보를 불러오는 중이에요.</p></div></section>
+      </div>
 
       <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="이름 또는 MBTI 검색" aria-label="이름 또는 MBTI 검색" autocomplete="off" autocapitalize="off"></label>
 
