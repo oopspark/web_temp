@@ -30,3 +30,19 @@ dialog{border:1px solid #e2e7de;padding:30px;width:min(440px,calc(100vw - 36px))
 .birthday-grid .next-month .birthday-date{color:#657b68}
 .birthday-grid .birthday-empty{font-size:12px;color:var(--muted);padding:10px 0}
 @media(max-width:359px){.birthday-grid{gap:10px}.birthday-grid .birthday-banner{padding:14px}.birthday-grid .birthday-banner h2{font-size:13px}}
+
+/* Charcoal background with light content panels */
+:root{--paper:#252b32}
+body{color:#eef1f3}
+.group-photo-card,.count-pill,.search-box,.filter-card,.member-card,.profile-card,.birthday-banner,.detail-rows,.dialog-avatar{color:var(--ink)}
+.members-heading .eyebrow,.results-toolbar,.sort-label select{color:#b1bbc4}
+.sort-label option{background:#fff;color:var(--ink)}
+.primary-link{background:#526e82;color:#fff}
+.primary-link:hover{background:#607f95}
+.bottom-nav{background:#293139f2;border-color:#46515d}
+.bottom-nav a{color:#a9b5be}
+.bottom-nav a[aria-selected=true]{background:#465764;color:#fff}
+.empty-state{color:#eef1f3}
+.empty-state p{color:#b1bbc4}
+dialog{background:#f7f5f0}
+.load-error{color:var(--ink)}
