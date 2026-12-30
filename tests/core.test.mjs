@@ -5,11 +5,14 @@ import { dimensions, cycle, patternFor, matchesMBTI, filterMembers, birthdayText
 
 const catalog = JSON.parse(await readFile(new URL('../data/cohort.json', import.meta.url), 'utf8'));
 
-test('the published catalog contains exactly the 28 supplied names and 16 five-line profiles', () => {
+test('the published catalog contains the 27 CSV names, actual birthdays and 16 five-line profiles', () => {
   assert.equal(validateCatalog(catalog), catalog);
-  const expected = '권예나 권하정 김다은 김민현 김수민 김예빈 김예준 김효영 남지현 노건휘 박나희 박세진 박정환 박지민 박현석 변수현 서지우 신재학 엄지이 이요한 이현민 이혜진 임현호 전지윤 정민지1 정민지2 정희우 황현주'.split(' ');
+  const expected = '장희우 김예빈 박현석 임현호 권예나 엄지이 전지윤 이현민 박정환 박세진 김민현 정민지j 서지우 김예준 노건휘 변수현 김효영 남지현 김수민 김다은 황현주 권하정 정민지p 박나희 이요한 신재학 이혜진'.split(' ');
   assert.deepEqual(catalog.members.map((member) => member.name), expected);
-  assert.ok(catalog.members.every((member) => member.isMBTIExample && member.birthdayMonth === null && member.birthdayDay === null));
+  assert.ok(catalog.members.every((member) => member.isMBTIExample === false && member.birthdayMonth !== null && member.birthdayDay !== null));
+  assert.equal(catalog.members.filter((member) => member.mbti).length, 26);
+  assert.equal(catalog.members.find((member) => member.name === '권예나').mbti, null);
+  assert.equal(birthdayText(catalog.members.find((member) => member.name === '박나희')), '11월 20일');
   assert.equal(catalog.capacity, 30);
 });
 
@@ -42,7 +45,7 @@ test('wheels wrap both directions without an endpoint', () => {
 });
 
 test('name search, case-insensitive type search, wildcard filter and birthday sorting combine correctly', () => {
-  assert.deepEqual(filterMembers(catalog.members, { query: '정민지' }).map((member) => member.name), ['정민지1', '정민지2']);
+  assert.deepEqual(filterMembers(catalog.members, { query: '정민지' }).map((member) => member.name), ['정민지j', '정민지p']);
   assert.equal(filterMembers(catalog.members, { query: ' enfp ' }).length, catalog.members.filter((member) => member.mbti === 'ENFP').length);
   assert.ok(filterMembers(catalog.members, { pattern: 'I---' }).every((member) => member.mbti.startsWith('I')));
   assert.equal(filterMembers(catalog.members, { query: '아무도없음' }).length, 0);

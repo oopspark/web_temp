@@ -204,6 +204,12 @@ function updateCatalog() {
   $('#member-count').setAttribute('aria-label', `정원 ${catalog.capacity}명 중 ${catalog.members.length}명`);
   $('#welcome-copy').replaceChildren(document.createTextNode(`지금은 ${catalog.members.length}명이 함께하고 있어요.`), document.createElement('br'), document.createTextNode(`나머지 ${catalog.capacity - catalog.members.length}명의 만남도 기다리고 있어요.`));
   $('#example-note').hidden = !catalog.members.some((member) => member.isMBTIExample);
+  const missingBirthdays = catalog.members.filter((member) => !member.birthdayMonth).length;
+  const missingMBTIs = catalog.members.filter((member) => !member.mbti).length;
+  const missing = [];
+  if (missingBirthdays) missing.push(`생일 미등록 ${missingBirthdays}명`);
+  if (missingMBTIs) missing.push(`MBTI 미등록 ${missingMBTIs}명`);
+  $('.data-note').textContent = missing.length ? `${missing.join(' · ')} · 추가 정보를 기다리고 있어요.` : '전달받은 생일과 MBTI를 표시하고 있어요.';
   const month = new Date().getMonth() + 1;
   $('#birthday-title').textContent = `${month}월의 생일`;
   const birthdays = catalog.members.filter((member) => member.birthdayMonth === month).sort((a, b) => birthdayKey(a) - birthdayKey(b));

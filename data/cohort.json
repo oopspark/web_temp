@@ -2,228 +2,220 @@
   "capacity": 30,
   "members": [
     {
-      "id": "member-01",
-      "name": "권예나",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ENFJ",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-02",
-      "name": "권하정",
-      "birthdayMonth": null,
-      "birthdayDay": null,
+      "id": "member-csv-001",
+      "name": "장희우",
+      "birthdayMonth": 1,
+      "birthdayDay": 4,
       "mbti": "INTJ",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-03",
-      "name": "김다은",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "INTP",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-04",
-      "name": "김민현",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ISTP",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-05",
-      "name": "김수민",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ISTJ",
-      "isMBTIExample": true
+      "isMBTIExample": false
     },
     {
       "id": "member-06",
       "name": "김예빈",
-      "birthdayMonth": null,
-      "birthdayDay": null,
+      "birthdayMonth": 5,
+      "birthdayDay": 16,
       "mbti": "ISFJ",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-07",
-      "name": "김예준",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ENTP",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-08",
-      "name": "김효영",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "INFJ",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-09",
-      "name": "남지현",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ISFP",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-10",
-      "name": "노건휘",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "INFJ",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-11",
-      "name": "박나희",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ESTP",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-12",
-      "name": "박세진",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ESTJ",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-13",
-      "name": "박정환",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ENTJ",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-14",
-      "name": "박지민",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ENFP",
-      "isMBTIExample": true
+      "isMBTIExample": false
     },
     {
       "id": "member-15",
       "name": "박현석",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "INTP",
-      "isMBTIExample": true
+      "birthdayMonth": 8,
+      "birthdayDay": 10,
+      "mbti": "ISTP",
+      "isMBTIExample": false
     },
     {
-      "id": "member-16",
-      "name": "변수현",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "INTJ",
-      "isMBTIExample": true
+      "id": "member-csv-004",
+      "name": "임현호",
+      "birthdayMonth": 3,
+      "birthdayDay": 20,
+      "mbti": "ENFJ",
+      "isMBTIExample": false
     },
     {
-      "id": "member-17",
-      "name": "서지우",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ESFP",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-18",
-      "name": "신재학",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ISFP",
-      "isMBTIExample": true
+      "id": "member-01",
+      "name": "권예나",
+      "birthdayMonth": 4,
+      "birthdayDay": 21,
+      "mbti": null,
+      "isMBTIExample": false
     },
     {
       "id": "member-19",
       "name": "엄지이",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ESFJ",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-20",
-      "name": "이요한",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "INFP",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-21",
-      "name": "이현민",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ISTJ",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-22",
-      "name": "이혜진",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ESFP",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-23",
-      "name": "임현호",
-      "birthdayMonth": null,
-      "birthdayDay": null,
+      "birthdayMonth": 9,
+      "birthdayDay": 19,
       "mbti": "ESTP",
-      "isMBTIExample": true
+      "isMBTIExample": false
     },
     {
       "id": "member-24",
       "name": "전지윤",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "INFP",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-25",
-      "name": "정민지1",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ENTP",
-      "isMBTIExample": true
-    },
-    {
-      "id": "member-26",
-      "name": "정민지2",
-      "birthdayMonth": null,
-      "birthdayDay": null,
+      "birthdayMonth": 5,
+      "birthdayDay": 9,
       "mbti": "ISTP",
-      "isMBTIExample": true
+      "isMBTIExample": false
     },
     {
-      "id": "member-27",
-      "name": "정희우",
-      "birthdayMonth": null,
-      "birthdayDay": null,
-      "mbti": "ENFP",
-      "isMBTIExample": true
+      "id": "member-21",
+      "name": "이현민",
+      "birthdayMonth": 4,
+      "birthdayDay": 10,
+      "mbti": "ISTJ",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-13",
+      "name": "박정환",
+      "birthdayMonth": 9,
+      "birthdayDay": 14,
+      "mbti": "INFP",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-12",
+      "name": "박세진",
+      "birthdayMonth": 10,
+      "birthdayDay": 28,
+      "mbti": "INTJ",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-csv-011",
+      "name": "김민현",
+      "birthdayMonth": 4,
+      "birthdayDay": 1,
+      "mbti": "ISTJ",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-csv-012",
+      "name": "정민지j",
+      "birthdayMonth": 5,
+      "birthdayDay": 18,
+      "mbti": "ISTJ",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-17",
+      "name": "서지우",
+      "birthdayMonth": 5,
+      "birthdayDay": 11,
+      "mbti": "INTP",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-07",
+      "name": "김예준",
+      "birthdayMonth": 12,
+      "birthdayDay": 8,
+      "mbti": "ISTP",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-csv-015",
+      "name": "노건휘",
+      "birthdayMonth": 7,
+      "birthdayDay": 3,
+      "mbti": "ENFJ",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-16",
+      "name": "변수현",
+      "birthdayMonth": 3,
+      "birthdayDay": 2,
+      "mbti": "ENFJ",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-08",
+      "name": "김효영",
+      "birthdayMonth": 8,
+      "birthdayDay": 19,
+      "mbti": "ISTJ",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-09",
+      "name": "남지현",
+      "birthdayMonth": 7,
+      "birthdayDay": 9,
+      "mbti": "ISFP",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-05",
+      "name": "김수민",
+      "birthdayMonth": 5,
+      "birthdayDay": 29,
+      "mbti": "ESFP",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-03",
+      "name": "김다은",
+      "birthdayMonth": 9,
+      "birthdayDay": 7,
+      "mbti": "ISFP",
+      "isMBTIExample": false
     },
     {
       "id": "member-28",
       "name": "황현주",
-      "birthdayMonth": null,
-      "birthdayDay": null,
+      "birthdayMonth": 10,
+      "birthdayDay": 23,
+      "mbti": "ENFP",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-02",
+      "name": "권하정",
+      "birthdayMonth": 6,
+      "birthdayDay": 25,
       "mbti": "ISFJ",
-      "isMBTIExample": true
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-csv-023",
+      "name": "정민지p",
+      "birthdayMonth": 9,
+      "birthdayDay": 25,
+      "mbti": "INTP",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-11",
+      "name": "박나희",
+      "birthdayMonth": 11,
+      "birthdayDay": 20,
+      "mbti": "ISTJ",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-20",
+      "name": "이요한",
+      "birthdayMonth": 4,
+      "birthdayDay": 26,
+      "mbti": "ISFP",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-18",
+      "name": "신재학",
+      "birthdayMonth": 3,
+      "birthdayDay": 15,
+      "mbti": "ENFP",
+      "isMBTIExample": false
+    },
+    {
+      "id": "member-22",
+      "name": "이혜진",
+      "birthdayMonth": 9,
+      "birthdayDay": 18,
+      "mbti": "ENTJ",
+      "isMBTIExample": false
     }
   ],
   "profiles": {
