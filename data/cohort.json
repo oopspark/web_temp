@@ -1,0 +1,344 @@
+{
+  "capacity": 30,
+  "members": [
+    {
+      "id": "member-01",
+      "name": "권예나",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ENFJ",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-02",
+      "name": "권하정",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "INTJ",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-03",
+      "name": "김다은",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "INTP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-04",
+      "name": "김민현",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ISTP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-05",
+      "name": "김수민",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ISTJ",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-06",
+      "name": "김예빈",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ISFJ",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-07",
+      "name": "김예준",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ENTP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-08",
+      "name": "김효영",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "INFJ",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-09",
+      "name": "남지현",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ISFP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-10",
+      "name": "노건휘",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "INFJ",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-11",
+      "name": "박나희",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ESTP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-12",
+      "name": "박세진",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ESTJ",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-13",
+      "name": "박정환",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ENTJ",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-14",
+      "name": "박지민",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ENFP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-15",
+      "name": "박현석",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "INTP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-16",
+      "name": "변수현",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "INTJ",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-17",
+      "name": "서지우",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ESFP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-18",
+      "name": "신재학",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ISFP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-19",
+      "name": "엄지이",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ESFJ",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-20",
+      "name": "이요한",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "INFP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-21",
+      "name": "이현민",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ISTJ",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-22",
+      "name": "이혜진",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ESFP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-23",
+      "name": "임현호",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ESTP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-24",
+      "name": "전지윤",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "INFP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-25",
+      "name": "정민지1",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ENTP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-26",
+      "name": "정민지2",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ISTP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-27",
+      "name": "정희우",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ENFP",
+      "isMBTIExample": true
+    },
+    {
+      "id": "member-28",
+      "name": "황현주",
+      "birthdayMonth": null,
+      "birthdayDay": null,
+      "mbti": "ISFJ",
+      "isMBTIExample": true
+    }
+  ],
+  "profiles": {
+    "ISTJ": [
+      "경험으로 확인한 사실을 판단의 바탕으로 삼아요.",
+      "세부 사항을 꼼꼼히 살피고 정확성을 중시해요.",
+      "맡은 일은 꾸준히 마무리하려는 책임감이 있어요.",
+      "일과 생활을 체계적으로 정돈하는 편이에요.",
+      "가까운 관계를 오래 이어가며 신뢰를 쌓아요."
+    ],
+    "ISFJ": [
+      "주변 사람에게 무엇이 필요한지 세심하게 살펴요.",
+      "말뿐인 위로보다 실제로 도움이 되려 해요.",
+      "작은 부분도 챙기며 맡은 일을 성실히 해내요.",
+      "익숙한 질서와 차분한 일상을 편하게 느껴요.",
+      "드러내기보다 꾸준한 배려로 마음을 전해요."
+    ],
+    "INFJ": [
+      "사람과 일에서 깊은 의미와 목적을 찾으려 해요.",
+      "자신의 가치에 맞는 미래를 그리는 편이에요.",
+      "모두에게 도움이 된다고 느낄 때 몰입해요.",
+      "관계의 조화를 살피며 상대를 이해하려 해요.",
+      "깊은 생각은 믿고 가까운 사람에게 나눠요."
+    ],
+    "INTJ": [
+      "눈앞의 일 너머 장기적인 방향을 생각해요.",
+      "복잡한 상황을 하나의 체계로 이해하려 해요.",
+      "목표에 이르는 방법을 독립적으로 설계해요.",
+      "익숙한 답보다 더 나은 해결책을 탐색해요.",
+      "생각을 충분히 정리한 뒤 계획을 추진해요."
+    ],
+    "ISTP": [
+      "사실과 작동 원리를 차분하게 관찰해요.",
+      "문제가 생기면 실행 가능한 해법부터 찾아요.",
+      "위기에도 침착하게 필요한 일을 판단해요.",
+      "관심 분야의 기술과 실력을 깊이 익혀요.",
+      "자율성을 지키며 실질적인 도움을 주려 해요."
+    ],
+    "ISFP": [
+      "조용히 관찰하며 사람마다 다른 모습을 존중해요.",
+      "눈에 띄기보다 자연스럽게 곁을 도우려 해요.",
+      "상대를 쉽게 판단하지 않고 배려하는 편이에요.",
+      "엄격한 틀보다 자유롭고 유연한 방식을 좋아해요.",
+      "요란한 관심보다 조용한 인정을 편하게 느껴요."
+    ],
+    "INFP": [
+      "자신이 소중히 여기는 가치에서 동기를 얻어요.",
+      "상상력과 호기심으로 여러 가능성을 탐색해요.",
+      "경험을 깊이 돌아보며 스스로 성장하려 해요.",
+      "다른 사람의 신념과 마음도 이해하려 해요.",
+      "가까운 사람에게 따뜻하고 진솔한 모습을 보여요."
+    ],
+    "INTP": [
+      "현상을 논리적인 구조로 이해하려고 해요.",
+      "관심 있는 개념과 원리를 깊이 파고들어요.",
+      "새로운 생각을 충분히 검토한 뒤 판단해요.",
+      "독립적으로 문제를 탐구하는 시간을 즐겨요.",
+      "넓은 교류보다 편하게 마음을 여는 관계를 둬요."
+    ],
+    "ESTP": [
+      "지금 눈앞의 상황과 기회를 빠르게 파악해요.",
+      "직접 움직이며 현실적인 해결책을 찾아요.",
+      "순발력과 재치로 문제에 유연하게 대응해요.",
+      "사람들과 함께하는 활동에서 활기를 느껴요.",
+      "세세한 통제보다 스스로 해볼 자유를 중시해요."
+    ],
+    "ESFP": [
+      "친근하고 활기 있게 사람들과 어울려요.",
+      "함께하는 시간을 즐겁게 만드는 데 관심이 있어요.",
+      "주변 상황과 사람들의 필요를 빠르게 살펴요.",
+      "변화에 유연하게 맞추며 즉흥성을 즐겨요.",
+      "실용적인 도움과 따뜻한 격려를 나누려 해요."
+    ],
+    "ENFP": [
+      "새로운 사람과 도전에서 가능성을 발견해요.",
+      "풍부한 아이디어로 여러 해결책을 떠올려요.",
+      "변화에 유연하게 적응하며 새 시도를 즐겨요.",
+      "사람들의 마음을 북돋고 참여를 이끌어내요.",
+      "하나의 길에 머물기보다 관심사를 넓혀가요."
+    ],
+    "ENTP": [
+      "사람과 시스템 속 연결과 패턴을 발견해요.",
+      "익숙한 문제도 새로운 관점에서 바라봐요.",
+      "전략을 짜거나 아이디어를 주고받길 즐겨요.",
+      "토론을 통해 생각의 가능성을 시험해 봐요.",
+      "어려운 상황에서도 재치 있게 해법을 찾아요."
+    ],
+    "ESTJ": [
+      "목표와 결과를 분명히 하며 일을 추진해요.",
+      "사람과 업무를 체계적으로 조직하는 편이에요.",
+      "자료와 근거를 바탕으로 현실적으로 판단해요.",
+      "함께할 일의 순서와 기준을 명확하게 전해요.",
+      "약속과 계획을 지키며 신뢰를 쌓으려 해요."
+    ],
+    "ESFJ": [
+      "사람들의 필요를 알아차리고 먼저 챙겨요.",
+      "가까운 사람과 공동체의 유대를 소중히 해요.",
+      "도움을 꾸준히 줄 수 있도록 일을 정리해요.",
+      "협력하며 편안하고 조화로운 분위기를 만들어요.",
+      "함께 지켜온 약속과 가치를 존중하는 편이에요."
+    ],
+    "ENFJ": [
+      "다른 사람의 마음과 바람을 세심하게 살펴요.",
+      "의미 있는 대화와 서로의 성장을 중요하게 여겨요.",
+      "사람들을 격려하며 공동의 목표로 이끌어요.",
+      "의견 차이를 조율하고 관계의 조화를 추구해요.",
+      "남을 먼저 챙기느라 자신의 바람을 미루기도 해요."
+    ],
+    "ENTJ": [
+      "전체 흐름을 보며 장기적인 목표를 세워요.",
+      "복잡한 상황을 분석하고 우선순위를 정해요.",
+      "결정을 내리면 사람과 일을 이끌며 추진해요.",
+      "생각과 기준을 분명하고 직접적으로 전해요.",
+      "관계에서는 공정함과 실질적인 지지를 중시해요."
+    ]
+  },
+  "groupPhoto": null
+}
