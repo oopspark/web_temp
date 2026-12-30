@@ -24,7 +24,7 @@ function route() {
     $(`#${panel}-tab`).tabIndex = panel === name ? 0 : -1;
   }
   currentPanel = name;
-  document.title = `${name === 'members' ? '동기들' : '우리 48기'} · 무역보험공사 48기`;
+  document.title = name === 'members' ? '동기 명단 · 무역보험공사 48기' : '무역보험공사 48기';
   window.scrollTo({ top: scrollPositions[name], behavior: 'instant' });
 }
 
@@ -168,6 +168,7 @@ function updateProfile(pattern) {
   $('#filter-pattern').textContent = pattern;
   $('#profile-type').textContent = pattern;
   const lines = catalog?.profiles[pattern];
+  $('.profile-card').hidden = !lines;
   const container = $('#profile-lines');
   const source = $('#profile-source');
   if (lines) {
@@ -175,7 +176,7 @@ function updateProfile(pattern) {
     source.href = `https://www.mbtionline.com/mbti-types/${pattern.toLowerCase()}`;
     source.hidden = false;
   } else {
-    container.replaceChildren(element('p', 'muted', '네 글자를 모두 선택하면 해당 유형의 특징이 보여요.'));
+    container.replaceChildren();
     source.hidden = true;
     source.removeAttribute('href');
   }
@@ -192,7 +193,7 @@ function updateResults() {
   if (!state.query.trim() && pattern === '----') {
     for (let i = 0; i < catalog.capacity - catalog.members.length; i++) {
       const pending = element('div', 'pending-card');
-      pending.append(element('span', 'pending-symbol', '+'), element('strong', '', '합류 예정'), element('span', '', '곧 만나요'));
+      pending.append(element('span', 'pending-symbol', '+'), element('strong', '', '등록 예정'));
       cards.push(pending);
     }
   }
@@ -202,19 +203,7 @@ function updateResults() {
 function updateCatalog() {
   $('#member-count').textContent = `${catalog.members.length} / ${catalog.capacity}`;
   $('#member-count').setAttribute('aria-label', `정원 ${catalog.capacity}명 중 ${catalog.members.length}명`);
-  const remaining = catalog.capacity - catalog.members.length;
-  $('#welcome-copy').replaceChildren(
-    document.createTextNode(remaining > 0 ? `지금은 ${catalog.members.length}명이 함께하고 있어요.` : '서른 명의 동기가 모두 함께하고 있어요.'),
-    document.createElement('br'),
-    document.createTextNode(remaining > 0 ? `나머지 ${remaining}명의 만남도 기다리고 있어요.` : '우리 48기의 이야기를 함께 만들어가요.')
-  );
   $('#example-note').hidden = !catalog.members.some((member) => member.isMBTIExample);
-  const missingBirthdays = catalog.members.filter((member) => !member.birthdayMonth).length;
-  const missingMBTIs = catalog.members.filter((member) => !member.mbti).length;
-  const missing = [];
-  if (missingBirthdays) missing.push(`생일 미등록 ${missingBirthdays}명`);
-  if (missingMBTIs) missing.push(`MBTI 미등록 ${missingMBTIs}명`);
-  $('.data-note').textContent = missing.length ? `${missing.join(' · ')} · 추가 정보를 기다리고 있어요.` : '전달받은 생일과 MBTI를 표시하고 있어요.';
   for (const group of birthdayMonths(catalog.members)) {
     $(`#birthday-title-${group.key}`).textContent = `${group.label} · ${group.month}월`;
     const list = $(`#birthdays-${group.key}`);
@@ -227,7 +216,7 @@ function updateCatalog() {
         return button;
       }));
     } else {
-      list.replaceChildren(element('p', 'birthday-empty', '등록된 생일이 없어요.'));
+      list.replaceChildren(element('p', 'birthday-empty', '생일자 없음'));
     }
   }
   if (catalog.groupPhoto && !$('#group-photo-area img')) {

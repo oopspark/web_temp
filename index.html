@@ -4,75 +4,69 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f7f5f0">
-  <meta name="description" content="무역보험공사 48기, 함께 시작한 우리의 이야기와 동기들.">
+  <meta name="description" content="무역보험공사 48기 명단, 생일, MBTI.">
   <meta name="apple-mobile-web-app-title" content="우리 48기">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <title>우리 48기 · 무역보험공사</title>
+  <title>무역보험공사 48기</title>
   <link rel="icon" type="image/png" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="styles.css?v=photo-birthdays-2">
-  <script type="module" src="app.js?v=photo-birthdays-2"></script>
+  <link rel="stylesheet" href="styles.css?v=copy-3">
+  <script type="module" src="app.js?v=copy-3"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 바로가기</a>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="우리 48기 첫 화면">
+    <a class="brand" href="#home" aria-label="48기 첫 화면">
       <img src="assets/icon-192.png" width="36" height="36" alt="">
-      <span>우리 48기</span>
+      <span>48기</span>
     </a>
-    <span class="header-note">K-SURE <span class="header-divider">/</span> 48TH CLASS</span>
   </header>
 
   <main id="main">
     <section id="home-panel" class="panel home-panel" role="tabpanel" aria-labelledby="home-tab">
-      <div class="eyebrow">OUR FIRST CHAPTER</div>
-      <h1>함께 시작한 우리,<br>무역보험공사 <span class="accent">48기.</span></h1>
-      <p class="intro">서로 다른 서른 명의 이야기가<br class="mobile-break"> 하나의 시작으로 이어지는 곳.</p>
+      <h1>무역보험공사 48기</h1>
       <figure class="group-photo-card">
         <div id="group-photo-area" class="group-photo-area has-photo">
           <img class="group-photo" src="assets/group-photo.jpg" width="1600" height="1200" alt="무역보험공사 48기 합숙연수 단체사진" fetchpriority="high" decoding="async">
         </div>
-        <figcaption><div><span class="eyebrow">TOGETHER, FROM DAY ONE</span><strong>서른 명, 하나의 시작</strong></div><span class="chapter-number" aria-hidden="true">48</span></figcaption>
+        <figcaption><strong>48기 합숙연수</strong><span class="photo-date">2026.12.28–29</span></figcaption>
       </figure>
-      <div class="welcome-row"><span class="welcome-star" aria-hidden="true">✳</span><div><h2>반가워요, 동기 여러분</h2><p id="welcome-copy">서른 명의 동기가 모두 함께하고 있어요.<br>우리 48기의 이야기를 함께 만들어가요.</p></div></div>
-      <a class="primary-link" href="#members">우리 동기들 알아보기 <span aria-hidden="true">↗</span></a>
-      <p class="closing-copy">우리의 이야기는 이제 시작.</p>
+      <a class="primary-link" href="#members">동기 명단 <span aria-hidden="true">↗</span></a>
     </section>
 
     <section id="members-panel" class="panel members-panel" role="tabpanel" aria-labelledby="members-tab" hidden>
-      <div class="members-heading"><div><p class="eyebrow">서로를 알아가는 시간</p><h1>우리 동기들</h1></div><span id="member-count" class="count-pill">30 / 30</span></div>
+      <div class="members-heading"><h1>동기 명단</h1><span id="member-count" class="count-pill">30 / 30</span></div>
       <div class="birthday-grid">
-        <section class="birthday-banner" aria-labelledby="birthday-title-current"><h2 id="birthday-title-current">이번 달 생일</h2><div id="birthdays-current"><p>생일 정보를 불러오는 중이에요.</p></div></section>
-        <section class="birthday-banner next-month" aria-labelledby="birthday-title-next"><h2 id="birthday-title-next">다음 달 생일</h2><div id="birthdays-next"><p>생일 정보를 불러오는 중이에요.</p></div></section>
+        <section class="birthday-banner" aria-labelledby="birthday-title-current"><h2 id="birthday-title-current">이번 달 생일</h2><div id="birthdays-current"><p>불러오는 중</p></div></section>
+        <section class="birthday-banner next-month" aria-labelledby="birthday-title-next"><h2 id="birthday-title-next">다음 달 생일</h2><div id="birthdays-next"><p>불러오는 중</p></div></section>
       </div>
 
       <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="이름 또는 MBTI 검색" aria-label="이름 또는 MBTI 검색" autocomplete="off" autocapitalize="off"></label>
 
       <section class="filter-card" aria-labelledby="filter-title">
-        <div class="filter-heading"><h2 id="filter-title">MBTI로 찾기</h2><button id="reset-filter" class="text-button" type="button">초기화</button></div>
+        <div class="filter-heading"><h2 id="filter-title">MBTI 필터</h2><button id="reset-filter" class="text-button" type="button">초기화</button></div>
         <div id="wheels" class="wheel-grid"></div>
-        <div class="filter-footer"><p id="wheel-help">- 는 무관 · 한 방향으로 계속 돌려보세요</p><output id="filter-pattern" aria-label="선택한 MBTI 조건">----</output></div>
+        <div class="filter-footer"><p id="wheel-help">- : 무관</p><output id="filter-pattern" aria-label="선택한 MBTI 조건">----</output></div>
       </section>
-      <p id="example-note" class="example-note" hidden><span aria-hidden="true">ⓘ</span> 예시로 넣은 MBTI이며 실제 정보가 아니에요.</p>
+      <p id="example-note" class="example-note" hidden>MBTI 예시 데이터</p>
       <div class="results-toolbar"><p id="results-count" role="status" aria-live="polite" aria-atomic="true">동기 30명</p><label class="sort-label">정렬 <select id="sort" aria-label="동기 정렬"><option value="name">이름순</option><option value="birthday">생일순</option></select></label></div>
       <div id="member-grid" class="member-grid" aria-label="동기 명단"></div>
-      <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h2>조건에 맞는 동기가 없어요</h2><p>이름이나 MBTI 조건을 바꿔보세요.</p><button id="show-all" class="secondary-button" type="button">전체 동기 보기</button></div>
-      <p class="data-note">등록된 생일·MBTI를 기준으로 표시해요.</p>
+      <div id="empty-state" class="empty-state" hidden><h2>검색 결과 없음</h2><button id="show-all" class="secondary-button" type="button">전체 보기</button></div>
 
-      <section class="profile-card" aria-labelledby="profile-title">
+      <section class="profile-card" aria-labelledby="profile-title" hidden>
         <div class="profile-heading"><h2 id="profile-title">MBTI 특징</h2><span id="profile-type" class="type-pattern">----</span></div>
-        <div id="profile-lines"><p class="muted">네 글자를 모두 선택하면 해당 유형의 특징이 보여요.</p></div>
-        <a id="profile-source" class="source-link" target="_blank" rel="noopener noreferrer" hidden>참고: MBTIonline 유형별 설명 ↗</a>
+        <div id="profile-lines"></div>
+        <a id="profile-source" class="source-link" target="_blank" rel="noopener noreferrer" hidden>출처: MBTIonline ↗</a>
       </section>
     </section>
-    <div id="load-error" class="load-error" role="alert" hidden><h2>명단을 불러오지 못했어요</h2><p>연결을 확인하고 다시 시도해 주세요.</p><button id="retry" class="secondary-button" type="button">다시 시도</button></div>
-    <noscript><p class="load-error">동기 명단과 MBTI 다이얼을 보려면 브라우저의 JavaScript를 켜주세요.</p></noscript>
+    <div id="load-error" class="load-error" role="alert" hidden><h2>명단을 불러올 수 없습니다</h2><p>인터넷 연결을 확인해 주세요.</p><button id="retry" class="secondary-button" type="button">재시도</button></div>
+    <noscript><p class="load-error">명단을 보려면 JavaScript를 활성화해 주세요.</p></noscript>
   </main>
 
   <nav class="bottom-nav" aria-label="주요 메뉴"><div role="tablist" aria-label="앱 화면">
-    <a id="home-tab" href="#home" role="tab" aria-controls="home-panel" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8" cy="9" r="1.3"/><path d="m4 17 5-5 4 4 3-3 5 5"/></svg><span>우리 48기</span></a>
-    <a id="members-tab" href="#members" role="tab" aria-controls="members-panel" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6m2 3a6 6 0 0 1 3 5v2"/></svg><span>동기들</span></a>
+    <a id="home-tab" href="#home" role="tab" aria-controls="home-panel" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8" cy="9" r="1.3"/><path d="m4 17 5-5 4 4 3-3 5 5"/></svg><span>단체사진</span></a>
+    <a id="members-tab" href="#members" role="tab" aria-controls="members-panel" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6m2 3a6 6 0 0 1 3 5v2"/></svg><span>명단</span></a>
   </div></nav>
 
   <dialog id="member-dialog" aria-labelledby="dialog-name">
